@@ -35,6 +35,10 @@ yarn migration:run
 4. Запуск приложения
 Bash
 
+# API
+localhost:3000/docs - документация.
+localhost:3000/api - API
+
 # Режим разработки
 yarn start:dev
 🛠 Доступные скрипты
